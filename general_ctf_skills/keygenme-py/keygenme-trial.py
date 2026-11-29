@@ -58,21 +58,21 @@ star_db_trial = {
 
 def intro_trial():
     print("\n===============================================\n"
-          "Welcome to the Arcane Calculator, " + username_trial + "!\n")
+        "Welcome to the Arcane Calculator, " + username_trial + "!\n")
     print("This is the trial version of Arcane Calculator.")
     print("The full version may be purchased in person near\n"
-          "the galactic center of the Milky Way galaxy. \n"
-          "Available while supplies last!\n"
-          "=====================================================\n\n")
+        "the galactic center of the Milky Way galaxy. \n"
+        "Available while supplies last!\n"
+        "=====================================================\n\n")
 
 
 def menu_trial():
     print("___Arcane Calculator___\n\n"
-          "Menu:\n"
-          "(a) Estimate Astral Projection Mana Burn\n"
-          "(b) [LOCKED] Estimate Astral Slingshot Approach Vector\n"
-          "(c) Enter License Key\n"
-          "(d) Exit Arcane Calculator")
+        "Menu:\n"
+        "(a) Estimate Astral Projection Mana Burn\n"
+        "(b) [LOCKED] Estimate Astral Slingshot Approach Vector\n"
+        "(c) Enter License Key\n"
+        "(d) Exit Arcane Calculator")
 
     choice = input("What would you like to do, "+ username_trial +" (a/b/c/d)? ")
 
@@ -92,14 +92,14 @@ def menu_trial():
         print("Bye!")
     else:
         print("That choice is not valid. Please enter a single, valid "
-              "lowercase letter choice (a/b/c/d).")
+            "lowercase letter choice (a/b/c/d).")
 
 
 def validate_choice(menu_choice):
     if menu_choice == "a" or \
-       menu_choice == "b" or \
-       menu_choice == "c" or \
-       menu_choice == "d":
+    menu_choice == "b" or \
+    menu_choice == "c" or \
+    menu_choice == "d":
         return True
     else:
         return False
@@ -114,7 +114,7 @@ def estimate_burn():
         mana_cost_low = ly**2
         mana_cost_high = ly**3
         print("\n"+ target_system +" will cost between "+ str(mana_cost_low) \
-              +" and "+ str(mana_cost_high) +" stone(s) to project to\n\n")
+            +" and "+ str(mana_cost_high) +" stone(s) to project to\n\n")
     else:
         # TODO : could add option to list known stars
         print(star_db_trial)
@@ -123,7 +123,7 @@ def estimate_burn():
 
 def locked_estimate_vector():
     print("\n\nYou must buy the full version of this software to use this "
-          "feature!\n\n")
+        "feature!\n\n")
 
 
 def enter_license():
@@ -214,13 +214,13 @@ def decrypt_full_version(key_str):
             global jump_into_full
             jump_into_full = True
             print("\nFull version written to 'keygenme.py'.\n\n"+ \
-                  "Exiting trial version...")
+                "Exiting trial version...")
     except FileExistsError:
         sys.stderr.write("Full version of keygenme NOT written to disk, "+ \
-                         "ERROR: 'keygenme.py' file already exists.\n\n"+ \
-                         "ADVICE: If this existing file is not valid, "+ \
-                         "you may try deleting it and entering the "+ \
-                         "license key again. Good luck")
+                        "ERROR: 'keygenme.py' file already exists.\n\n"+ \
+                        "ADVICE: If this existing file is not valid, "+ \
+                        "you may try deleting it and entering the "+ \
+                        "license key again. Good luck")
 
 
 def ui_flow():

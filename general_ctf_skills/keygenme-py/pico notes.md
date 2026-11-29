@@ -1,0 +1,2 @@
+Flag for keygenme-trial.py:
+academy{1n_7h3_kk3y_of_9edf443b}
